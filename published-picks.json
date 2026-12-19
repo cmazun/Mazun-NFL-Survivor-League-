@@ -44,17 +44,32 @@
     {
       "week": 9,
       "team": "San Francisco 49ers",
-      "result": "P"
+      "result": "W"
     },
     {
       "week": 10,
       "team": "Buffalo Bills",
-      "result": "P"
+      "result": "W"
     },
     {
       "week": 11,
       "team": "Houston Texans",
-      "result": "P"
+      "result": "W"
+    },
+    {
+      "week": 12,
+      "team": "Cincinnati Bengals",
+      "result": "W"
+    },
+    {
+      "week": 13,
+      "team": "Minnesota Vikings",
+      "result": "W"
+    },
+    {
+      "week": 14,
+      "team": "Chicago Bears",
+      "result": "W"
     }
   ],
   "Corey": [
@@ -102,17 +117,32 @@
     {
       "week": 9,
       "team": "Kansas City Chiefs",
-      "result": "P"
+      "result": "W"
     },
     {
       "week": 10,
       "team": "Los Angeles Rams",
-      "result": "P"
+      "result": "W"
     },
     {
       "week": 11,
       "team": "Denver Broncos",
-      "result": "P"
+      "result": "W"
+    },
+    {
+      "week": 12,
+      "team": "Dallas Cowboys",
+      "result": "L"
+    },
+    {
+      "week": 13,
+      "team": "Buffalo Bills",
+      "result": "L"
+    },
+    {
+      "week": 14,
+      "team": "Chicago Bears",
+      "result": "W"
     }
   ],
   "Tyler": [
@@ -160,17 +190,32 @@
     {
       "week": 9,
       "team": "Kansas City Chiefs",
-      "result": "P"
+      "result": "W"
     },
     {
       "week": 10,
       "team": "Buffalo Bills",
-      "result": "P"
+      "result": "W"
     },
     {
       "week": 11,
       "team": "Denver Broncos",
-      "result": "P"
+      "result": "W"
+    },
+    {
+      "week": 12,
+      "team": "Dallas Cowboys",
+      "result": "L"
+    },
+    {
+      "week": 13,
+      "team": "Tampa Bay Buccaneers",
+      "result": "W"
+    },
+    {
+      "week": 14,
+      "team": "Chicago Bears",
+      "result": "W"
     }
   ],
   "Dad": [
@@ -218,16 +263,36 @@
     {
       "week": 9,
       "team": "Kansas City Chiefs",
-      "result": "P"
+      "result": "W"
     },
     {
       "week": 10,
       "team": "Los Angeles Rams",
-      "result": "P"
+      "result": "W"
     },
     {
       "week": 11,
       "team": "Chicago Bears",
+      "result": "W"
+    },
+    {
+      "week": 12,
+      "team": "Washington Commanders",
+      "result": "W"
+    },
+    {
+      "week": 13,
+      "team": "Denver Broncos",
+      "result": "W"
+    },
+    {
+      "week": 14,
+      "team": "Seattle Seahawks",
+      "result": "W"
+    },
+    {
+      "week": 15,
+      "team": "Green Bay Packers",
       "result": "P"
     }
   ]
