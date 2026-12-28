@@ -281,7 +281,7 @@ function renderMazunNews(){
   story('THE DEFENDING CHAMPION', 'DAD STILL HAS THE 2025 TROPHY','Last season’s champion has the hardware. This season, Dad is '+stats.find(x=>x.name==='Dad').w+'–'+stats.find(x=>x.name==='Dad').l+'. The Fireball scouting department remains unavailable for comment.')
  ];
  host.innerHTML='<div class="mln-lead"><div class="mln-tag">TOP STORY · THROUGH WEEK '+latestWeek+'</div><h3>'+headline+'</h3><p>'+leadText+'</p></div><div class="mln-grid">'+stories.join('')+'</div>';
- const pairs=[['Corey','Tyler'],['Dad','Ryan'],['Corey','Dad'],['Tyler','Ryan']];
+ const pairs=[['Corey','Tyler'],['Dad','Ryan'],['Corey','Dad'],['Tyler','Ryan'],['Corey','Ryan']];
  rivals.innerHTML='<div style="overflow-x:auto"><table class="mln-rival"><thead><tr><th>Rivalry</th><th>Weeks won</th><th>Edge</th><th>Latest swing</th></tr></thead><tbody>'+pairs.map(([a,b])=>{
  const aa=data[a]||[],bb=data[b]||[];let aw=0,bw=0,last='—';for(let w=1;w<=18;w++){const x=aa.find(p=>p.week===w),y=bb.find(p=>p.week===w);if(!x||!y||!['W','L'].includes(x.result)||!['W','L'].includes(y.result)||x.result===y.result)continue;if(x.result==='W')aw++;else bw++;last='W'+w+': '+(x.result==='W'?a:b);}
  return '<tr><td><strong>'+a+' vs '+b+'</strong></td><td>'+aw+'–'+bw+'</td><td>'+(aw===bw?'Tied':aw>bw?a:b)+'</td><td>'+last+'</td></tr>';}).join('')+'</tbody></table></div><p class="note">Rivalry score counts weeks where both made picks and only one won. It is not the NFL teams’ head-to-head record.</p>';
