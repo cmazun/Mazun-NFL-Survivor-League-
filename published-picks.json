@@ -70,6 +70,11 @@
       "week": 14,
       "team": "Chicago Bears",
       "result": "W"
+    },
+    {
+      "week": 15,
+      "team": "Green Bay Packers",
+      "result": "W"
     }
   ],
   "Corey": [
@@ -147,7 +152,7 @@
     {
       "week": 15,
       "team": "Tampa Bay Buccaneers",
-      "result": "P"
+      "result": "L"
     }
   ],
   "Tyler": [
@@ -220,6 +225,11 @@
     {
       "week": 14,
       "team": "Chicago Bears",
+      "result": "W"
+    },
+    {
+      "week": 15,
+      "team": "Green Bay Packers",
       "result": "W"
     }
   ],
@@ -298,7 +308,7 @@
     {
       "week": 15,
       "team": "Green Bay Packers",
-      "result": "P"
+      "result": "W"
     }
   ]
 }
